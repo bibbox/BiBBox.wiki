@@ -1,9 +1,9 @@
 BiBBox Wiki.
 
 ==Themes:==
- RD-Connect
- BBMRI-ERIC
- BBMRI- National Nodes
+ [[Theme:RD-Connect]]
+ [[Theme:BBMRI-ERIC]]
+ [[Theme:BBMRI- National Nodes]]
 
 ==Portlets:==
 
