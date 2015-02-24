@@ -8,3 +8,6 @@ BiBBox Wiki.
 ==Portlets:==
 
 ==Hooks:==
+
+==Naming convention:==
+* [[NamingConvention:Naming convention]]
