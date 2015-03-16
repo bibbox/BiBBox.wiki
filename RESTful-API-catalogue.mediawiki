@@ -1,3 +1,24 @@
 == RESTful API catalogue ==
 
 This section describes the entry point to a list of all registries and/or biobank ID and related metadata. A filtering/query interface can be found here [[RESTful API search interface]].  
+
+=== Get (organization) IDs of all registries and biobanks ===
+
+* http://catalogue.rd-connect.eu/apiv1/regbbs 
+** Http.GET
+** Example
+** Respone: JSONArray with ID, Display Name, and RDF URI 
+
+=== Get (organization) IDs of registries ===
+
+* http://catalogue.rd-connect.eu/apiv1/regs 
+** Http.GET
+** Example
+** Respone: JSONArray with ID, Display Name, and RDF URI 
+
+=== Get (organization) IDs of biobanks ===
+
+* http://catalogue.rd-connect.eu/apiv1/bbs
+** Http.GET
+** Example
+** Respone: JSONArray with ID, Display Name, and RDF URI 
