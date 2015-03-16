@@ -12,17 +12,20 @@ This section describes the entry point to a list of all registries and/or bioban
     [
        {
            "ID": "FR-65551",
-           "name": "French registry of patients with a dystrophinopathy"
+           "type": "registry", 
+           "name": "French registry of patients with a dystrophinopathy",
            "URI": "http://catalogue.rd-connect.eu/resource/registry/FR-65551"
        },
        {
            "ID": "NL-11121",
-           "name": "European Cystic Fibrosis Society Patient Registry"
+           "type": "registry", 
+           "name": "European Cystic Fibrosis Society Patient Registry",
            "URI": "http://catalogue.rd-connect.eu/resource/registry/NL-11121"
        },
        {
            "ID": "INT-11049",
-           "name": "EBCare Registry"
+           "type": "registry",  
+           "name": "EBCare Registry",
            "URI":"http://catalogue.rd-connect.eu/resource/registry/INT-11049"
        }
     ]
