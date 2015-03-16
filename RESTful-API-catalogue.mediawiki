@@ -8,19 +8,39 @@ This section describes the entry point to a list of all registries and/or bioban
 ** Http.GET
 ** Example
 ** Respone: JSONArray with ID, Display Name, and RDF URI 
+ <nowiki>
+[
+       {
+           "ID": "FR-65551",
+           "name": "French registry of patients with a dystrophinopathy (Duchenne or Becker Musucular Dystrophy)"
+           "URI":  "http://catalogue.rd-connect.eu/resource/registry/FR-65551"
+       },
+       {
+           "ID": "NL-11121",
+           "name": "European Cystic Fibrosis Society Patient Registry (ECFS Registry)"
+           "URI":  "http://catalogue.rd-connect.eu/resource/registry/NL-11121"
+       },
+       {
+           "ID": "INT-11049",
+           "name": "EBCare Registry"
+           "URI":  "http://catalogue.rd-connect.eu/resource/registry/INT-11049"
+       }
+    ]
+
+ </nowiki>
 
 === Get (organization) IDs of registries ===
 
 * http://catalogue.rd-connect.eu/apiv1/regs 
 ** Http.GET
-** Example
+** Example: same as for http://catalogue.rd-connect.eu/apiv1/regbbs 
 ** Respone: JSONArray with ID, Display Name, and RDF URI 
 
 === Get (organization) IDs of biobanks ===
 
 * http://catalogue.rd-connect.eu/apiv1/bbs 
 ** Http.GET
-** Example
+** Example: same as for http://catalogue.rd-connect.eu/apiv1/regbbs 
 ** Respone: JSONArray with ID, Display Name, and RDF URI 
 
 === Get organization details ===
