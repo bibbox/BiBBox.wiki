@@ -64,7 +64,7 @@ This section describes the entry point to a list of all registries and/or bioban
      "address": {
          "adress line 1": "Laboratory of Molecular Genetics",
          "adress line 2": "Inserm U827",
-         "street" : "60, rue de Navacelles"
+         "street" : "60, rue de Navacelles",
          "zip": "34394",
          "city": "Montpellier",
          "country": "France",
@@ -74,7 +74,7 @@ This section describes the entry point to a list of all registries and/or bioban
          "title": "Dr.",
          "first name": "Sylvie",
          "last name" : "TUFFERY-GIRAUD",
-         "tel": "++33 4 11 75 98 79"",
+         "tel": "++33 4 11 75 98 79",
          "email": "sylvie.tuffery@inserm.fr"
      },
      "Type of Host Institution" : "Hospital", 
