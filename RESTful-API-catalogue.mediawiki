@@ -51,4 +51,65 @@ This section describes the entry point to a list of all registries and/or bioban
 * http://catalogue.rd-connect.eu/apiv1/regbbs/'''identifier''' 
 ** Http.GET
 ** http://catalogue.rd-connect.eu/apiv1/regbbs/FR-65551 
-** Respone: JSONArray with the main descriptive fields about a registry / biobank
+** Respone: JSON Record with the main descriptive fields about a registry / biobank
+
+<pre> 
+   {
+     "ID": "FR-65551",
+     "type": "registry", 
+     "name": "French registry of patients with a dystrophinopathy",
+     "URI": "http://catalogue.rd-connect.eu/resource/registry/FR-65551"
+     "Date of Inclusion": "02/03/2015", 
+     "Last Activities": "13/03/2015",
+     "address": {
+         "adress line 1": "Laboratory of Molecular Genetics",
+         "adress line 2": "Inserm U827",
+         "street" : "60, rue de Navacelles"
+         "zip": "34394",
+         "city": "Montpellier",
+         "country": "France",
+     },
+     "url": "http://www.umd.be",
+     "main contact": {
+         "title": "Dr.",
+         "first name": "Sylvie",
+         "last name" : "TUFFERY-GIRAUD",
+         "tel": "++33 4 11 75 98 79"",
+         "email": "sylvie.tuffery@inserm.fr"
+     },
+     "Type of Host Institution" : "Hospital", 
+     "Source of funding":	"National Authority",
+     "Target population":	"National",
+     "also listed in:"	  "TREAT-NMD",
+     "diseases":  [
+        {
+         "name": "Duchenne muscular dystrophy",
+         "number": "",
+         "gene": "DMD", 
+         "orphacode": "ORPHA 98896"
+         "icd10": "G71.0",
+         "omim": "#310200";
+         "synonym": "Severe dystrophinopathy, Duchenne type" 
+        },
+        {
+         "name": "Becker muscular dystrophy",
+         "number": "",
+         "gene": "DMD", 
+         "orphacode": "ORPHA 98895",
+         "icd10": "G71.0",
+         "omim": "#159050;#300376";
+         "synonym": "BMD, Becker dystrophinopathy" 
+        }, 
+        {
+         "name": "Symptomatic form of muscular dystrophy of Duchenne and Becker in female carriers",
+         "number": "",
+         "gene": "",
+         "orphacode": "ORPHA 206546"
+         "icd10":"G71.0",
+         "omim": "",
+         "synonym": ""
+        }
+     ]
+}
+
+</pre> 
