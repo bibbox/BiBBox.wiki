@@ -18,7 +18,14 @@ This section describes the entry point to a list of all registries and/or bioban
 
 === Get (organization) IDs of biobanks ===
 
-* http://catalogue.rd-connect.eu/apiv1/bbs
+* http://catalogue.rd-connect.eu/apiv1/bbs 
 ** Http.GET
 ** Example
 ** Respone: JSONArray with ID, Display Name, and RDF URI 
+
+=== Get organization details ===
+
+* http://catalogue.rd-connect.eu/apiv1/regbbs/'''identifier''' 
+** Http.GET
+** Example
+** Respone: JSONArray with the main descriptive fields about a registry / biobank
