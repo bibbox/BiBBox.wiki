@@ -9,15 +9,15 @@ This section describes the entry point to a list of all registries and/or bioban
 ** Example
 ** Respone: JSONArray with ID, Display Name, and RDF URI 
 <pre> 
-[
+    [
        {
            "ID": "FR-65551",
-           "name": "French registry of patients with a dystrophinopathy (Duchenne or Becker Musucular Dystrophy)"
+           "name": "French registry of patients with a dystrophinopathy"
            "URI":  "http://catalogue.rd-connect.eu/resource/registry/FR-65551"
        },
        {
            "ID": "NL-11121",
-           "name": "European Cystic Fibrosis Society Patient Registry (ECFS Registry)"
+           "name": "European Cystic Fibrosis Society Patient Registry"
            "URI":  "http://catalogue.rd-connect.eu/resource/registry/NL-11121"
        },
        {
