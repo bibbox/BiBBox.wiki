@@ -1,0 +1,3 @@
+== RESTful API curator database ==
+
+This section describes an API to access data in the curator database (candidates, master list). This API is for RD-CONNECT developers only.   
