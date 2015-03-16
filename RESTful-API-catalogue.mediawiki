@@ -8,7 +8,7 @@ This section describes the entry point to a list of all registries and/or bioban
 ** Http.GET
 ** Example
 ** Respone: JSONArray with ID, Display Name, and RDF URI 
- <nowiki>
+<pre> 
 [
        {
            "ID": "FR-65551",
@@ -27,7 +27,7 @@ This section describes the entry point to a list of all registries and/or bioban
        }
     ]
 
- </nowiki>
+</pre> 
 
 === Get (organization) IDs of registries ===
 
