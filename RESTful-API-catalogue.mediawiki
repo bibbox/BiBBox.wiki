@@ -27,5 +27,5 @@ This section describes the entry point to a list of all registries and/or bioban
 
 * http://catalogue.rd-connect.eu/apiv1/regbbs/'''identifier''' 
 ** Http.GET
-** Example
+** http://catalogue.rd-connect.eu/apiv1/regbbs/FR-65551 
 ** Respone: JSONArray with the main descriptive fields about a registry / biobank
