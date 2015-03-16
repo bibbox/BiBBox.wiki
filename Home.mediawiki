@@ -2,8 +2,11 @@ __NOTOC__
 
 ==  RD-CONNECT ID-card and BBMRI national catalogues ==
 
-=== RESTfull API ===
+=== RESTful API ===
 
+* [[RESTful API catalogue]]
+* [[RESTful API curator database]]
+* [[RESTful API search interface]]
 
 ===Themes:===
 * [[Theme:RD-Connect]]
