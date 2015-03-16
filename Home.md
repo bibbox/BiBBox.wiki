@@ -1,4 +1,4 @@
-= Software Components for RD-CONNECT ID-card and BBMRI national catalogues
+= Software Components for RD-CONNECT ID-card and BBMRI national catalogues =
 
 == RESTfull API ==
 
