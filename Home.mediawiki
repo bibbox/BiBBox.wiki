@@ -1,6 +1,6 @@
 __NOTOC__
 
-== Software Components for RD-CONNECT ID-card and BBMRI national catalogues ==
+==  RD-CONNECT ID-card and BBMRI national catalogues ==
 
 === RESTfull API ===
 
