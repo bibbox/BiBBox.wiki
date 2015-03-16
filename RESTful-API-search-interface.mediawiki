@@ -1,0 +1,3 @@
+== RESTful API search interface ==
+
+Details about the filtering/query interface. 
