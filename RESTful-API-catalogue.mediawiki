@@ -11,19 +11,19 @@ This section describes the entry point to a list of all registries and/or bioban
 <pre> 
     [
        {
-           "ID": "FR-65551",
+           "ID": "65551",
            "type": "registry", 
            "name": "French registry of patients with a dystrophinopathy",
            "URI": "http://catalogue.rd-connect.eu/resource/registry/FR-65551"
        },
        {
-           "ID": "NL-11121",
+           "ID": "11121",
            "type": "registry", 
            "name": "European Cystic Fibrosis Society Patient Registry",
            "URI": "http://catalogue.rd-connect.eu/resource/registry/NL-11121"
        },
        {
-           "ID": "INT-11049",
+           "ID": "11049",
            "type": "registry",  
            "name": "EBCare Registry",
            "URI":"http://catalogue.rd-connect.eu/resource/registry/INT-11049"
@@ -50,12 +50,12 @@ This section describes the entry point to a list of all registries and/or bioban
 
 * http://catalogue.rd-connect.eu/apiv1/regbbs/'''identifier''' 
 ** Http.GET
-** http://catalogue.rd-connect.eu/apiv1/regbbs/FR-65551 
+** http://catalogue.rd-connect.eu/apiv1/regbb/organization-id/65551 
 ** Respone: JSON Record with the main descriptive fields about a registry / biobank
 
 <pre> 
    {
-     "ID": "FR-65551",
+     "ID": "65551",
      "type": "registry", 
      "name": "French registry of patients with a dystrophinopathy",
      "URI": "http://catalogue.rd-connect.eu/resource/registry/FR-65551"
