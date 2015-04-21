@@ -4,3 +4,5 @@
 * **Package:** at.graz.meduni.liferay.portlet.bibbox.network
 
 ## Discription
+
+## Example Screenshots
