@@ -14,7 +14,7 @@ __NOTOC__
 * [[Theme:BBMRI- National Nodes]]
 
 ===Portlets:===
-==BiBBoxCommonServices-portlet:==
+====BiBBoxCommonServices-portlet:====
 * [[Portlet:NetworkViewOrganizations]]
 
 ===Hooks:===
