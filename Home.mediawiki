@@ -1,27 +1,27 @@
 __NOTOC__
 
-==  RD-CONNECT ID-card and BBMRI national catalogues ==
+=  RD-CONNECT ID-card and BBMRI national catalogues =
 
-=== RESTful API ===
+== RESTful API ==
 
 * [[RESTful API catalogue]]
 * [[RESTful API curator database]]
 * [[RESTful API search interface]]
 
-===Themes:===
+==Themes:==
 * [[Theme:RD-Connect]]
 * [[Theme:BBMRI-ERIC]]
 * [[Theme:BBMRI- National Nodes]]
 
-===Portlets:===
-====Events:====
+==Portlets:==
+===Events:===
 * [[Events:Definition]]
-====BiBBoxCommonServices-portlet:====
+===BiBBoxCommonServices-portlet:===
 * [[Portlet:NetworkViewOrganizations]]
-====RDConnect-Events-portlet:====
+===RDConnect-Events-portlet:===
 * [[Portlet:EventFeed]]
 
-===Hooks:===
+==Hooks:==
 
-===Naming convention:===
+==Naming convention:==
 * [[NamingConvention:Naming convention]]
