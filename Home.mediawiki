@@ -14,8 +14,12 @@ __NOTOC__
 * [[Theme:BBMRI- National Nodes]]
 
 ===Portlets:===
+====Events:====
+* [[Events:Definition]]
 ====BiBBoxCommonServices-portlet:====
 * [[Portlet:NetworkViewOrganizations]]
+====RDConnect-Events-portlet:====
+* [[Portlet:EventFeed]]
 
 ===Hooks:===
 
