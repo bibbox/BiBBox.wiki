@@ -15,7 +15,7 @@ __NOTOC__
 
 ==Portlets:==
 ===Events:===
-* [[Events:Definition]]
+* [[Event:Definition]]
 ===BiBBoxCommonServices-portlet:===
 * [[Portlet:NetworkViewOrganizations]]
 ===RDConnect-Events-portlet:===
