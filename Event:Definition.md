@@ -12,6 +12,6 @@ type
 
 "id": id for the link
 
-[urlend] ==> </a>
+[urlend] ==> `</a>`
 
 ## Event Type Definition
