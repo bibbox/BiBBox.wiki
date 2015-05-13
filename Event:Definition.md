@@ -19,4 +19,4 @@ type
 * New Biobank Published
 * New Registry Published
 * Network Updated
-* Organization Updated
+* Data Updated
