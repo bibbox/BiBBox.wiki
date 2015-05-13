@@ -15,3 +15,8 @@ type
 [urlend] ==> `</a>`
 
 ## Event Type Definition
+* Candidate Propose
+* New Biobank Published
+* New Registry Published
+* Network Updated
+* Organization Updated
