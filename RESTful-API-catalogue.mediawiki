@@ -126,5 +126,5 @@ http://catalogue.rd-connect.eu/apiv1/updatedisease/organization-id/11729/disease
 ** space is the URL are escaped by %20
 ** Example
 <pre>
-/api/jsonws/idcard-portlet.rdconnect/updatedisease/organization-id/11729/diseasename/Paroxysmal%20nocturnal%20hemoglobinuria/count/250
+http://catalogue.rd-connect.eu/apiv1//updatedisease/organization-id/11729/diseasename/Paroxysmal%20nocturnal%20hemoglobinuria/count/250
 </pre>
