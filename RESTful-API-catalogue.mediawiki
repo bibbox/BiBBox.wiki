@@ -113,3 +113,10 @@ This section describes the entry point to a list of all registries and/or bioban
 }
 
 </pre> 
+=== Set DiseaseMatrix Entry ===
+* http://catalogue.rd-connect.eu/apiv1/updatedisease/organization-id/parameter1/diseasematrix-id/parameter2/count/parameter3
+** Http.POST
+** Example
+<pre>
+http://catalogue.rd-connect.eu/apiv1/updatedisease/organization-id/11729/diseasematrix-id/123/count/200
+</pre>
