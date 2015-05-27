@@ -120,3 +120,10 @@ This section describes the entry point to a list of all registries and/or bioban
 <pre>
 http://catalogue.rd-connect.eu/apiv1/updatedisease/organization-id/11729/diseasematrix-id/123/count/200
 </pre>
+
+* http://catalogue.rd-connect.eu/apiv1/updatedisease/organization-id/parameter1/diseasename/parameter2/count/parameter3
+** Http.POST
+** Example
+<pre>
+/api/jsonws/idcard-portlet.rdconnect/updatedisease/organization-id/11729/diseasename/Paroxysmal%20nocturnal%20hemoglobinuria/count/250
+</pre>
