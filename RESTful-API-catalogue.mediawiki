@@ -113,6 +113,14 @@ This section describes the entry point to a list of all registries and/or bioban
 }
 
 </pre> 
+=== Search (organization) IDs of all registries and biobanks with search term ===
+* http://catalogue.rd-connect.eu/apiv1/updatedisease/organization-id/parameter1/diseasematrix-id/parameter2/count/parameter3
+** Http.POST
+** Example
+<pre>
+http://catalogue.rd-connect.eu/apiv1/findorganizationbyname/organizationname/'''NAME_SEARCH'''
+</pre>
+
 === Set DiseaseMatrix Entry ===
 * http://catalogue.rd-connect.eu/apiv1/updatedisease/organization-id/parameter1/diseasematrix-id/parameter2/count/parameter3
 ** Http.POST
